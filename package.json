@@ -1,0 +1,35 @@
+{
+  "name": "gov-data-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Government Data Portal - Enterprise Web UI with ExtJS React",
+  "author": "Alex Snowopard",
+  "license": "MIT",
+  "dependencies": {
+    "@extjs/reactor": "^7.0.0",
+    "@extjs/ext-react": "^7.6.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@fortawesome/fontawesome-free": "^6.4.0",
+    "react-router-dom": "^6.8.0",
+    "classnames": "^2.3.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "sass": "^1.62.1",
+    "vite": "^4.3.9",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "typescript": "^5.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "vite preview --port 4173"
+  },
+  "browserslist": {
+    "production": [">0.2%", "not dead", "not op_mini all"],
+    "development": ["last 1 chrome version", "last 1 firefox version", "last 1 safari version"]
+  }
+}
